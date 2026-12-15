@@ -1,0 +1,8 @@
+build/
+*.apk
+debug.keystore
+libs/*.aar
+libs/*.jar
+libs/x/
+icon-options/
+RELEASE-v1.0-draft.md
